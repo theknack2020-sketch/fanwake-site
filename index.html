@@ -3,19 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=https://theknackapps.com/fanwake/">
 <title>FanWake: Flash &amp; Light Alarm</title>
-<link rel="canonical" href="https://theknackapps.com/fanwake-site/">
-<meta name="description" content="An alarm clock you can see. Your whole screen flashes two colors you pick, with the flashlight and a buzz on every change. Free, no ads, no account.">
+<meta name="description" content="This page has moved to theknackapps.com/fanwake/.">
+<link rel="canonical" href="https://theknackapps.com/fanwake/">
 <style>
   :root {
     color-scheme: light dark;
-    --field: #F2EBD9; --surface: #FBF6EA; --ink: #232A31; --secondary: #545B63;
-    --hairline: #D8CFBB; --link: #1E4D78;
+    --field: #FBF7EE; --ink: #1A1208; --secondary: #5B5244;
+    --hairline: #E6DCC8; --link: #8A5A00;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --field: #0F161D; --surface: #18222C; --ink: #E9E1CA; --secondary: #AAA592;
-      --hairline: #2B3641; --link: #9DC4E8;
+      --field: #0A0A0F; --ink: #F3EEE4; --secondary: #B5AC9C;
+      --hairline: #2A251D; --link: #FFB040;
     }
   }
   * { box-sizing: border-box; }
@@ -23,94 +24,25 @@
   body { margin: 0; background: var(--field); color: var(--ink);
     font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 680px; margin: 0 auto; padding: 40px 16px 72px; }
-  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.4px; margin: 20px 0 4px; }
-  h2 { font-size: 20px; line-height: 1.3; margin: 40px 0 8px; }
-  h3 { font-size: 17px; margin: 0 0 6px; }
-  p, li { overflow-wrap: break-word; }
-  .sub { color: var(--secondary); margin: 0 0 20px; font-size: 19px; }
-  .lead { font-size: 19px; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.4px; margin: 20px 0 12px; }
+  p { overflow-wrap: break-word; margin: 4px 0 8px; font-size: 19px; }
   a { color: var(--link); }
-  ul { padding-left: 1.2em; margin: 8px 0; }
-  li { margin: 4px 0; }
-  .icon { width: 96px; height: 96px; border-radius: 22px; display: block; }
-  .button { display: inline-block; margin: 8px 0 4px; padding: 12px 20px; border-radius: 12px;
-    background: var(--ink); color: var(--field); text-decoration: none; font-weight: 600; min-height: 44px; }
-  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
-  .card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 14px; padding: 16px 18px; }
-  .card ul { margin: 0; }
-  .note { color: var(--secondary); font-size: 15px; }
+  p a { display: inline-block; min-height: 44px; padding: 7px 0; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--hairline); color: var(--secondary); font-size: 15px; }
-  footer a { display: inline-block; margin: 0 16px 8px 0; min-height: 24px; }
-  @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } h1 { font-size: 30px; } }
+  footer a { display: inline-block; margin: 0 16px 8px 0; min-height: 44px; padding: 10px 0; }
+  @media (max-width: 560px) { h1 { font-size: 30px; } }
 </style>
 </head>
 <body>
 <main>
-  <svg class="icon" viewBox="0 0 1024 1024" role="img" aria-label="FanWake icon">
-    <defs>
-      <radialGradient id="bloom" cx="0.5" cy="0.5" r="0.5">
-        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
-        <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.193"/>
-        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-      </radialGradient>
-    </defs>
-    <rect width="1024" height="1024" fill="#FFB81C"/>
-    <polygon points="0,0 1024,0 0,1024" fill="#E3262B"/>
-    <circle cx="512" cy="512" r="400" fill="url(#bloom)"/>
-    <circle cx="512" cy="512" r="150" fill="#FFFFFF"/>
-  </svg>
-
-  <h1>FanWake</h1>
-  <p class="sub">Flash &amp; Light Alarm for iPhone and iPad</p>
-
-  <p class="lead">An alarm clock you can see. Open it when it rings, or leave it on its bedside clock, and your whole screen flashes between two colors you pick. The flashlight can blink with it, the phone buzzes on every change, and the sound builds over 30 seconds.</p>
-
-  <a class="button" href="https://apps.apple.com/app/id6760596100">FanWake on the App Store</a>
-
-  <h2>How it rings</h2>
-  <ul>
-    <li><strong>iOS 26 and later:</strong> allow alarms when FanWake asks, and it rings like the Clock app, on the lock screen, even on silent and in Focus. Open it while it rings and the color flash starts, with your wake-up challenge if you chose one.</li>
-    <li><strong>iOS 17 to 25:</strong> each alarm is a time-sensitive notification that repeats every 30 seconds for about five minutes, even in Focus. On silent, your iPhone only vibrates. Tap it and the flash starts.</li>
-    <li><strong>Bedside clock:</strong> leave FanWake open on its dim bedside clock, on the charger. At alarm time the flash takes the whole screen, with sound even on silent.</li>
-  </ul>
-
-  <h2>Free, and FanWake Pro</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Free</h3>
-      <ul>
-        <li>3 alarms and 5 saved themes</li>
-        <li>24 color pairs and 26 ready-made themes</li>
-        <li>Slow and Medium flash</li>
-        <li>Math and Shake wake-up challenges</li>
-        <li>Bedside clock, sleep sounds, Bedtime timer and your wake-up streak</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>FanWake Pro</h3>
-      <ul>
-        <li>Unlimited alarms and saved themes</li>
-        <li>Fast and Accelerating flash</li>
-        <li>Typing and Memory challenges</li>
-        <li>Any two colors you like</li>
-        <li>Monthly or yearly, 7 days free for new subscribers</li>
-      </ul>
-    </div>
-  </div>
-  <p class="note">If FanWake Pro ends, every alarm you set keeps ringing exactly as you set it. There are no ads in either.</p>
-
-  <h2>Flashing light</h2>
-  <p>FanWake changes color at most twice a second, and asks about flashing light the first time you open it. With Reduce Flash in Settings, the colors fade once every 3 seconds and the flashlight stays steady.</p>
-
-  <h2>Private</h2>
-  <p>No account, no ads, no analytics, no tracking. Your alarms stay on your device. <a href="privacy/">Read the privacy policy</a>.</p>
+  <h1>FanWake: Flash &amp; Light Alarm</h1>
+  <p>The app's page is at <a href="https://theknackapps.com/fanwake/">theknackapps.com/fanwake/</a>.</p>
 
   <footer>
     <a href="support.html">Support</a>
     <a href="privacy/">Privacy Policy</a>
     <a href="terms/">Terms of Use</a>
     <a href="mailto:support@theknackapps.com">support@theknackapps.com</a>
-    <div>&copy; 2026 TheKnack</div>
   </footer>
 </main>
 </body>
